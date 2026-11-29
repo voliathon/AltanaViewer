@@ -197,12 +197,3 @@ While the original author's identity remains a mystery, the following individual
 * **Final Fantasy XI:** All assets and designs are property of Square Enix.
 
 > "To any developer, DAT-miner, or community member who contributed to this project over the last 20 years whose name may not appear on this list: please accept our sincerest apologies. Your hard work in documenting the world of Vana'diel has not gone unnoticed, and we are deeply grateful for your dedication to the community."
-
-
----
-### 🛠️ Other Projects by Voliathon
-
-If you enjoy AltanaViewer, check out my other Final Fantasy XI utilities:
-
-* **[AltanaListener](https://github.com/voliathon/AltanaListener):** The ultimate, open-source FFXI audio player. It automatically finds your local installation and lets you build custom playlists, loop tracks, and export FFXI music directly to `.wav` files with a modern, stable UI.
-
